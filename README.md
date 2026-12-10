@@ -67,5 +67,6 @@ Project: TRAVERO – Trips Made Easy!
 GitHub: https://github.com/Anika-Patrick
 
 7. Live Website:
+ https://anika-patrick.github.io/Wk1_Task2_BusinessPage/
 
 Developed by Anika Patrick as a part of the Week1 WeIntern Internship Assignment.
